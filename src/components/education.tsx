@@ -1,40 +1,39 @@
+import { Fragment } from "react"
 import { useTranslation } from "react-i18next"
 import { certifications } from "@/lib/data"
-import { useReveal } from "@/hooks/use-reveal"
-import { SectionLabel } from "./section-label"
+
+function Lines({ lines }: { lines: string[] }) {
+  return (
+    <p>
+      {lines.map((line, i) => (
+        <Fragment key={line}>
+          {i > 0 && <br />}
+          {line}
+        </Fragment>
+      ))}
+    </p>
+  )
+}
 
 export function Education() {
   const { t } = useTranslation()
-  const root = useReveal()
 
   return (
-    <section id="education" ref={root}>
-      <SectionLabel n="04" label={t("nav.education")} />
-      <h2 className="sec reveal">{t("education.heading")}</h2>
-      <div className="spectable edutable reveal">
-        <article className="trow">
-          <span className="ref">A</span>
-          <span className="period">{t("education.years")}</span>
-          <div>
-            <h3 className="role">{t("education.role")}</h3>
-            <p className="co">{t("education.school")}</p>
-          </div>
-          <p className="detail">{t("education.detail")}</p>
-        </article>
-      </div>
-
-      <h3 className="subsec reveal">{t("education.certifications")}</h3>
-      <div className="certgrid reveal-group">
-        {certifications.map((group) => (
-          <div className="certgroup" key={group.org}>
-            <h4>{group.org}</h4>
-            <ul>
-              {group.courses.map((course) => (
-                <li key={course}>{course}</li>
-              ))}
-            </ul>
-          </div>
-        ))}
+    <section id="education">
+      <h2>{t("education.heading")}</h2>
+      <div className="columns">
+        <div>
+          <h3>{t("education.degree")}</h3>
+          <Lines lines={[t("education.school"), t("education.years")]} />
+        </div>
+        <div>
+          <h3>{t("education.certifications")}</h3>
+          <Lines lines={certifications} />
+        </div>
+        <div>
+          <h3>{t("languages.heading")}</h3>
+          <Lines lines={t("languages.lines", { returnObjects: true }) as string[]} />
+        </div>
       </div>
     </section>
   )

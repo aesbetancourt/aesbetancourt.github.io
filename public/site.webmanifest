@@ -1,18 +1,30 @@
 {
   "name": "Alejandro Sánchez · Senior Software Engineer",
   "short_name": "aesbetancourt",
-  "description": "Senior Software Engineer designing scalable distributed systems for AI-powered products.",
+  "description": "Senior Software Engineer. Builds AI products with the people who use them.",
   "start_url": "/",
   "scope": "/",
   "display": "standalone",
-  "background_color": "#0d0e11",
-  "theme_color": "#0d0e11",
+  "background_color": "#f1efe6",
+  "theme_color": "#f1efe6",
   "icons": [
     {
       "src": "/favicon.svg",
       "type": "image/svg+xml",
       "sizes": "any",
       "purpose": "any"
+    },
+    {
+      "src": "/icon-192.png",
+      "type": "image/png",
+      "sizes": "192x192",
+      "purpose": "any maskable"
+    },
+    {
+      "src": "/icon-512.png",
+      "type": "image/png",
+      "sizes": "512x512",
+      "purpose": "any maskable"
     }
   ]
 }

@@ -1,51 +1,25 @@
 <!doctype html>
-<html lang="en" class="dark">
+<html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <link rel="icon" href="/favicon.ico" sizes="32x32" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-
-    <!-- Reveal flag: only hide animated content when JS will animate it and
-         motion is allowed. No-JS / reduce-motion users see content immediately. -->
-    <script>
-      (function () {
-        try {
-          var mq = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)")
-          if (!mq || !mq.matches) document.documentElement.setAttribute("data-anim", "on")
-        } catch (e) {}
-      })()
-    </script>
 
     <!-- Primary meta -->
     <title>Alejandro Sánchez | Senior Software Engineer</title>
     <meta
       name="description"
-      content="Alejandro Sánchez, Senior Software Engineer and Founding Engineer at Entropy Systems. Designing scalable distributed systems for AI-powered products. Barcelona, Spain · EU."
+      content="Alejandro Sánchez, Senior Software Engineer and Founding Engineer at Entropy Systems. Builds AI products with the people who use them, from customer requirements to production. Based in Europe, EU citizen."
     />
     <meta name="author" content="Alejandro Sánchez" />
     <meta
       name="keywords"
-      content="Alejandro Sánchez, aesbetancourt, Senior Software Engineer, AI Engineer, system architecture, TypeScript, Python, Node.js, React, Next.js, distributed systems, LLM, AI agents, AWS, GCP"
+      content="Alejandro Sánchez, aesbetancourt, Senior Software Engineer, AI Engineer, Product Engineer, Forward Deployed Engineer, Full Stack Engineer, TypeScript, Python, Node.js, React, Next.js, distributed systems, LLM, AI agents, AWS, GCP"
     />
     <meta name="robots" content="index, follow, max-image-preview:large" />
-    <meta name="theme-color" content="#0f1b2d" />
-
-    <!-- Theme: apply the saved choice, else the system preference, before paint
-         so there's no light/dark flash. Defaults to dark when unknown. -->
-    <script>
-      (function () {
-        try {
-          var stored = localStorage.getItem("theme")
-          var sysLight = window.matchMedia && window.matchMedia("(prefers-color-scheme: light)").matches
-          var theme = stored === "light" || stored === "dark" ? stored : sysLight ? "light" : "dark"
-          var root = document.documentElement
-          root.classList.remove("light", "dark")
-          root.classList.add(theme)
-          var meta = document.querySelector('meta[name="theme-color"]')
-          if (meta) meta.setAttribute("content", theme === "light" ? "#f2efe7" : "#0f1b2d")
-        } catch (e) {}
-      })()
-    </script>
+    <meta name="theme-color" content="#f1efe6" />
 
     <link rel="canonical" href="https://aesbetancourt.dev/" />
     <link rel="manifest" href="/site.webmanifest" />
@@ -56,7 +30,7 @@
     <meta property="og:title" content="Alejandro Sánchez | Senior Software Engineer" />
     <meta
       property="og:description"
-      content="Senior Software Engineer and Founding Engineer at Entropy Systems. Designing scalable distributed systems for AI-powered products, built hands-on in TypeScript, Node.js and Python. Barcelona, Spain · EU."
+      content="Senior Software Engineer and Founding Engineer at Entropy Systems. Builds AI products with the people who use them, from customer requirements to production. Based in Europe, EU citizen."
     />
     <meta property="og:url" content="https://aesbetancourt.dev/" />
     <meta property="og:image" content="https://aesbetancourt.dev/og-image.png" />
@@ -71,14 +45,14 @@
     <meta name="twitter:title" content="Alejandro Sánchez | Senior Software Engineer" />
     <meta
       name="twitter:description"
-      content="Senior Software Engineer and Founding Engineer at Entropy Systems. Designing scalable distributed systems for AI-powered products. Barcelona, Spain · EU."
+      content="Senior Software Engineer and Founding Engineer at Entropy Systems. Builds AI products with the people who use them, from customer requirements to production. Based in Europe, EU citizen."
     />
     <meta name="twitter:image" content="https://aesbetancourt.dev/og-image.png" />
 
     <!-- Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@300;400;500;600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Alegreya+Sans:wght@400&family=Old+Standard+TT:ital@0;1&display=swap" rel="stylesheet" />
 
     <!-- Structured data -->
     <script type="application/ld+json">
@@ -88,14 +62,10 @@
         "name": "Alejandro Sánchez",
         "alternateName": "aesbetancourt",
         "jobTitle": "Senior Software Engineer",
-        "description": "Software engineer focused on system architecture and Founding Engineer at Entropy Systems, designing scalable distributed systems for AI-powered products (LLM agents, retrieval, speech-to-text) and building them hands-on with TypeScript, Node.js and Python.",
+        "description": "Software engineer who builds AI products with the people who use them: LLM agents, document processing and full-stack delivery in TypeScript, Node.js and Python. Founding Engineer at Entropy Systems.",
         "url": "https://aesbetancourt.dev/",
         "image": "https://aesbetancourt.dev/og-image.png",
-        "address": {
-          "@type": "PostalAddress",
-          "addressLocality": "Barcelona",
-          "addressCountry": "ES"
-        },
+        "knowsLanguage": ["es", "en", "ca", "it"],
         "sameAs": [
           "https://github.com/aesbetancourt",
           "https://www.linkedin.com/in/aesbetancourt/"
@@ -109,6 +79,7 @@
           "Next.js",
           "Distributed Systems",
           "Large Language Models",
+          "LLM Agents",
           "Retrieval-Augmented Generation",
           "AWS",
           "GCP",

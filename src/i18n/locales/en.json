@@ -1,194 +1,99 @@
 {
-  "brand": "aesbetancourt · engineering",
   "nav": {
-    "about": "About",
-    "experience": "Experience",
-    "projects": "Projects",
-    "education": "Education",
-    "stack": "Stack",
-    "contact": "Contact"
+    "work": "Work",
+    "projects": "Projects"
   },
-  "sidebar": {
-    "role": "Senior Software Engineer",
-    "founding": "Founding Engineer at Entropy Systems",
-    "location": "Barcelona, Spain · EU",
-    "resume": "Go to LinkedIn"
+  "links": {
+    "linkedin": "LinkedIn",
+    "github": "GitHub"
   },
   "hero": {
-    "lead": "Designing scalable distributed systems for <ai>AI</ai>-powered products.",
-    "sub": "Software engineer focused on system architecture: service boundaries, data flow and cloud infrastructure. I still ship the code, in TypeScript and Python.",
-    "focusValue": "system architecture · distributed systems · AI",
-    "meta": {
-      "role": "role",
-      "now": "now",
-      "focus": "focus",
-      "based": "based",
-      "github": "github"
+    "role": "Software engineer. I build AI products with the people who use them.",
+    "summary": "Founding engineer at Entropy Systems, with a full-stack background. Based in Europe, EU citizen.",
+    "portrait": "Engraved portrait of Alejandro Sánchez in a cap, round glasses and a wool coat"
+  },
+  "how": {
+    "heading": "How I work",
+    "entries": {
+      "customers": {
+        "title": "With customers",
+        "text": "I gather requirements directly with client companies, and work with leadership and the product team on what to build. Then I measure the result with SQL dashboards."
+      },
+      "ai": {
+        "title": "With AI",
+        "text": "My rule: LLMs for free text, deterministic code for exact numbers, and human review by risk. I have run LLM agents in production for more than two years."
+      },
+      "production": {
+        "title": "In production",
+        "text": "I own what I ship: 12 services on AWS and GCP at 99.9% uptime, written test-first and released daily."
+      }
     }
   },
-  "about": {
-    "p1": "I'm a <strong>software engineer focused on system architecture</strong>: I define service boundaries, data flow and cloud infrastructure, then build across the stack to ship it, from APIs and data layers to the interfaces and the AI on top.",
-    "founding": "As a <strong>founding engineer at Entropy Systems</strong>, I've shaped the architecture of our SaaS products for ISO standards auditing from day one. They're now used by ~40 client companies. I work with C-level leadership and the product team on the roadmap and architecture decisions.",
-    "p2": "My work centers on <strong>the decisions that are hard to change later</strong>: how services talk to each other, where data lives, and how the system fails and recovers. I build them test-first (TDD) with TypeScript, Node and Python, and keep a long-running interest in document tooling and developer-facing libraries.",
-    "p3": "Lately that means architecting <strong>AI-powered features</strong>: retrieval, LLM orchestration, provider-agnostic speech-to-text and the production plumbing that keeps them reliable."
-  },
   "experience": {
-    "heading": "Where I've worked",
+    "heading": "Where I’ve worked",
     "entries": {
       "entropy": {
         "company": "Entropy Systems",
         "role": "Founding Full Stack Engineer",
-        "years": "2023 — Present",
+        "years": "2023 to present",
+        "summary": "Three AI-powered SaaS products for ISO auditing, from the first architecture to daily releases.",
         "bullets": [
-          "Founding engineer: architected and delivered 3 SaaS products for ISO standards auditing, now used by ~40 client companies, in a small engineering team (3–5 engineers).",
-          "Worked directly with client companies to gather their requirements, and measured product KPIs with SQL queries and dashboards.",
-          "Co-designed the agentic architecture and agent harness on AWS Bedrock and GCP Vertex AI. Built the Bedrock agent pipelines for document processing, conversational assistants and workflow automation: ~2,000 audit documents per month and ~60% less manual review time.",
-          "Defined the service architecture and delivered it hands-on in TypeScript: React, Next.js and Vite on the frontend, Fastify, Node.js and Prisma on PostgreSQL on the backend, plus Go for internal projects.",
-          "Built the identity and access layer on Better Auth and OpenID Connect: passkeys (WebAuthn), 2FA, email verification, organization roles and invitations, OIDC single sign-on and CASL authorization, plus hardened admin sign-in (bounded sessions, rate limiting, nonce-based CSP, sign-in audit log).",
-          "Built a provider-agnostic speech-to-text (STT) engine that runs on AWS Transcribe or Google Cloud's Chirp 2 and Chirp 3 models, with no changes to the calling services.",
-          "Built the transaction handling for paid features and AI model usage on Stripe (Checkout Sessions with automatic tax, webhooks), including failure handling for those transactions.",
-          "Replaced a Puppeteer HTML-to-PDF pipeline with a Typst-based document and report generation system, cutting generation time and resource usage by ~90%.",
-          "Owned 12 distributed services across AWS and GCP with 99.9% uptime, built on event-driven and serverless patterns and performance-tested in simulated environments before each release.",
-          "Containerized services with Docker and built CI/CD pipelines that cut deployment time from ~1 hour to ~10 minutes, enabling daily releases.",
-          "Mentored engineers on the team and gave them regular feedback."
+          "Co-designed the agentic architecture and agent harness on AWS Bedrock and GCP Vertex AI. Built the Bedrock agent pipelines for document processing, conversational assistants and workflow automation.",
+          "Gathered requirements directly with client companies, and measured product KPIs with SQL dashboards.",
+          "Architected and delivered three multi-tenant, multi-cloud products in a team of 3 to 5 engineers: React and Next.js on the frontend, Fastify, Node.js and PostgreSQL on the backend.",
+          "Built a speech-to-text engine that runs on AWS Transcribe or Google Chirp, with no changes to the services that call it.",
+          "Built the GDPR and EU AI Act features, including AI-interaction notices and AI-content labels (Art. 50).",
+          "Built the identity layer: passkeys, single sign-on, and per-tenant roles and permissions."
         ]
       },
       "vintra": {
         "company": "Vintra, Inc.",
         "role": "Frontend Engineer",
-        "years": "2022 — 2023",
+        "years": "2022 to 2023",
+        "summary": "Moved a video analytics product to TypeScript, with requirements taken directly from clients.",
         "bullets": [
-          "Led migration of a ~80k-line video analytics codebase from legacy JavaScript to TypeScript, reducing production runtime errors by ~30%.",
-          "Introduced Vite and esbuild into the build pipeline, cutting build time from ~3 min to ~20 s.",
-          "Gathered requirements directly from clients, and partnered with product and design teams to deliver consistent UI behavior across a complex, data-rich surveillance interface."
+          "Led the migration of an 80k-line codebase from legacy JavaScript to TypeScript.",
+          "Gathered requirements directly from clients, and worked with product and design on a complex, data-rich interface.",
+          "Introduced Vite and esbuild, cutting build time from 3 min to 20 s."
         ]
       },
       "bita_lead": {
         "company": "BITA GmbH",
         "role": "UI Development Lead (full stack)",
         "years": "2022",
+        "summary": "Led front-end engineering for index and ETF analytics.",
         "bullets": [
-          "Led a team of 4 front-end engineers building 5 index and ETF analytics applications, setting engineering standards and driving delivery quality.",
-          "Introduced code reviews, linting and automated testing, raising test coverage from ~10% to ~70%.",
-          "Established shared component patterns and a consistent architecture across the applications.",
-          "Contributed across the stack: UI features in TypeScript and backend APIs in Python."
+          "Led a team of 4 engineers, and set the engineering standards across 5 applications.",
+          "Introduced code reviews, linting and automated testing."
         ]
       },
       "bita_dev": {
         "company": "BITA GmbH",
         "role": "Full Stack Engineer",
-        "years": "2021 — 2022",
+        "years": "2021 to 2022",
+        "summary": "Built index tools and async market-data workflows.",
         "bullets": [
-          "Built index construction and ETF analytics applications across frontend, backend and data layers.",
-          "Designed asynchronous RabbitMQ workflows ingesting ~1M market-data records per day.",
-          "Developed REST APIs and backend services in Python and Node.js on PostgreSQL and MongoDB, and wrote Go for internal index calculation projects."
+          "Designed RabbitMQ workflows, and built REST APIs in Python and Node.js on PostgreSQL and MongoDB."
         ]
       },
       "intelix": {
         "company": "Intelix Synergy",
         "role": "Application Developer",
-        "years": "2020 — 2021",
+        "years": "2020 to 2021",
+        "summary": "Built internal systems for registration and traceability.",
         "bullets": [
-          "Built 3 internal systems used daily by ~200 employees for registration, traceability and collaborator lifecycle management, using Python and Node.js.",
-          "Developed backend services in Java with Spring Boot.",
-          "Developed front-end interfaces and backend services to support business operations and data tracking workflows.",
-          "Deployed and operated services on Linux servers with NGINX as a reverse proxy."
+          "Built 3 systems in Python and Node.js, and backend services in Java with Spring Boot."
         ]
       }
     }
-  },
-  "projects": {
-    "heading": "What I build on my own",
-    "website": "Website",
-    "source": "Source on GitHub",
-    "entries": {
-      "charrette": {
-        "kind": "Web app · open source",
-        "tagline": "Draw it. Defend it. Face the crit.",
-        "bullets": [
-          "A practice tool for software architecture. You take a short business problem, set the scope, select the driving characteristics and a style, draw the diagram and write the trade-offs.",
-          "An AI reviewer reads the diagram and the text, scores seven dimensions from 1 to 5, quotes the evidence for each score and names the top risk.",
-          "Provider-agnostic by design: it runs on Claude Code, OpenCode, the Anthropic API or any OpenAI-compatible endpoint, including local models.",
-          "Includes 91 lessons in ten sections, from trade-offs to product decisions, worked examples, a glossary of 320+ terms, interview drills and read aloud. Local and single-user, with plain files in place of a database."
-        ]
-      },
-      "blueprints": {
-        "kind": "Desktop app",
-        "tagline": "Local-first workspace for specs, notes and diagrams",
-        "bullets": [
-          "A desktop workspace for specs, ADRs, runbooks and diagrams. A vault is a plain folder on disk: no database, no account, no cloud.",
-          "Opens each file in the right editor: rich Markdown with slash commands and wiki-links, Typst with live preview and PDF export, Mermaid, Excalidraw, and JSON, YAML or CSV with a graph view.",
-          "Git built in (stage, commit, diff, log), full-text search with regex, frontmatter tags and 36 templates for specs, ADRs and RFCs.",
-          "Made to feed AI coding agents: the status bar shows the token count of the open document. A Rust backend on Tauri v2 owns all file and Git access."
-        ]
-      },
-      "docreader": {
-        "kind": "Agentic system · open source",
-        "tagline": "AI agents that read your documents",
-        "bullets": [
-          "An AI agent gets a toolbox and a sandbox, and decides how to read each file: PDFs (text or scanned), spreadsheets, Word files, slides and images. No fixed pipeline.",
-          "Two modes: answer questions with their sources, or convert documents to structured Markdown or JSON. Each source is labelled after a code check against the original file.",
-          "Uses free local tools first (Python, poppler, tesseract) and pays for Google Document AI or Gemini only when the local view is not enough. A live meter shows every step and its cost.",
-          "Safe by design: each request runs in a fresh, hardened container with no secrets, no internet and read-only inputs. One broker holds every key and enforces the budget."
-        ]
-      },
-      "docspawner": {
-        "kind": "Worker · open source",
-        "tagline": "Typst template + JSON data → PDF, in one HTTP call",
-        "bullets": [
-          "A stateless PDF rendering worker, not an app. A service sends a Typst template and its JSON data, and gets the PDF back. Hexagonal architecture, with 13 ADRs.",
-          "Fast, with no headless browser: about 120 ms for a 3-page invoice with a chart and a payment QR code, and about 20 ms for a plain one.",
-          "Built to run as a fleet: a fixed number of render slots, a bounded queue, 503 with Retry-After when full and a graceful shutdown. Scale it by adding copies.",
-          "Deterministic and safe for untrusted templates: the same input gives the same PDF bytes. Each render has a timeout, size limits, its own folder and no network."
-        ]
-      }
-    }
-  },
-  "education": {
-    "heading": "Education",
-    "role": "Computer Engineering",
-    "school": "Jose Antonio Páez University · Venezuela",
-    "years": "2016 — 2020",
-    "detail": "Computer engineering degree, with foundations in software engineering, distributed systems and mathematics.",
-    "certifications": "Certifications & Learning"
-  },
-  "stack": {
-    "heading": "Patterns and tools I reach for",
-    "exploring": "Dashed: currently exploring",
-    "categories": {
-      "languages": "Languages",
-      "architecture": "Architecture & Patterns",
-      "ai": "AI Engineering",
-      "cloud": "Cloud & Infra",
-      "databases": "Data & Messaging",
-      "backend": "Backend",
-      "security": "Identity & Security",
-      "aiTools": "AI & Automation",
-      "devops": "DevOps & Networking",
-      "frontend": "Frontend"
-    }
-  },
-  "contact": {
-    "big": "Let's build something.",
-    "sayHello": "Let's talk →",
-    "links": {
-      "linkedin": "LinkedIn",
-      "github": "GitHub"
-    },
-    "colophon": "aesbetancourt · Senior Software Engineer"
-  },
-  "theme": {
-    "light": "Switch to light mode",
-    "dark": "Switch to dark mode"
   },
   "figures": {
     "clients": "client companies",
-    "services": "services owned",
+    "documents": "documents a month",
+    "review": "manual review time",
     "uptime": "uptime",
-    "deploys": "deploy time",
     "codebase": "lines migrated",
     "errors": "runtime errors",
-    "build": "build time",
     "team": "engineers led",
     "apps": "applications",
     "coverage": "test coverage",
@@ -196,29 +101,71 @@
     "systems": "internal systems",
     "users": "daily users"
   },
-  "columns": {
-    "ref": "Ref",
-    "period": "Period",
-    "role": "Role / company",
-    "scope": "Scope",
-    "figures": "Key figures",
-    "item": "No.",
-    "group": "Group",
-    "components": "Components"
+  "projects": {
+    "heading": "What I build on my own",
+    "website": "Website",
+    "source": "Source",
+    "websiteOf": "{{name}} website",
+    "sourceOf": "{{name}} source code",
+    "entries": {
+      "docreader": {
+        "tagline": "AI agents that read your documents and show their sources.",
+        "bullets": [
+          "An agent decides how to read each file, with free local tools first.",
+          "Code checks each source against the original file, and labels the result.",
+          "Each request runs in a fresh container, with no secrets and no internet.",
+          "One broker enforces the budget, and a live meter shows the cost of every step."
+        ]
+      },
+      "charrette": {
+        "tagline": "A practice tool for software architecture, with an AI reviewer.",
+        "bullets": [
+          "The reviewer reads your diagram and your text, and scores seven dimensions from 1 to 5.",
+          "It quotes the evidence for each score, and names the top risk.",
+          "It runs on several AI providers, including local models."
+        ]
+      },
+      "docspawner": {
+        "tagline": "Typst template and JSON data in, PDF out, in one HTTP call.",
+        "bullets": [
+          "A bounded queue: it answers 503 with Retry-After when full.",
+          "Deterministic: the same input gives the same PDF bytes."
+        ]
+      },
+      "blueprints": {
+        "tagline": "A local-first desktop workspace for specs, notes and diagrams.",
+        "bullets": [
+          "Plain files in a folder, with Git built in and no account.",
+          "Made to feed AI coding agents: it shows the token count of each document."
+        ]
+      }
+    }
   },
-  "titleblock": {
-    "project": "Project",
-    "drawnBy": "Drawn by",
-    "rev": "Rev",
-    "sheet": "Sheet"
+  "stack": {
+    "heading": "What I build with",
+    "groups": {
+      "ai": "AI",
+      "product": "Product",
+      "data": "Data",
+      "cloud": "Cloud",
+      "trust": "Trust"
+    }
   },
-  "diagram": {
-    "figure": "Fig. 01 — Typical system, simplified",
-    "docs": "~2,000 docs / month",
-    "review": "−60% manual review",
-    "agnostic": "provider-agnostic",
-    "noChanges": "no caller changes",
-    "uptime": "99.9% uptime",
-    "events": "event-driven"
+  "education": {
+    "heading": "Education and languages",
+    "degree": "Computer Engineering",
+    "school": "Jose Antonio Páez University, Venezuela",
+    "years": "2016 to 2020",
+    "certifications": "Certifications"
+  },
+  "languages": {
+    "heading": "Languages",
+    "lines": [
+      "Spanish (native), English (C1)",
+      "Catalan and Italian (A2)"
+    ]
+  },
+  "contact": {
+    "closing": "Let’s build something."
   }
 }

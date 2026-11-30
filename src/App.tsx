@@ -1,28 +1,26 @@
-import { Topbar } from "@/components/topbar"
-import { Hero } from "@/components/hero"
-import { About } from "@/components/about"
-import { Experience } from "@/components/experience"
-import { Projects } from "@/components/projects"
-import { Education } from "@/components/education"
-import { Stack } from "@/components/stack"
 import { Contact } from "@/components/contact"
-import { TitleBlock } from "@/components/title-block"
+import { Education } from "@/components/education"
+import { Engraving } from "@/components/engraving"
+import { Experience } from "@/components/experience"
+import { Hero } from "@/components/hero"
+import { HowIWork } from "@/components/how-i-work"
+import { Projects } from "@/components/projects"
+import { Stack } from "@/components/stack"
 
 function App() {
   return (
-    <div className="sheet">
-      <Topbar />
+    <>
+      <Engraving />
       <main>
         <Hero />
-        <About />
+        <HowIWork />
         <Experience />
         <Projects />
-        <Education />
         <Stack />
+        <Education />
         <Contact />
       </main>
-      <TitleBlock />
-    </div>
+    </>
   )
 }
 

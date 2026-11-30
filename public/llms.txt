@@ -1,8 +1,8 @@
 # Alejandro Sánchez · Senior Software Engineer
 
-> Software engineer focused on system architecture: service boundaries, data flow and cloud infrastructure for scalable distributed systems and AI-powered features (LLM orchestration, retrieval, speech-to-text). Builds them hands-on with TypeScript, Node.js and Python. Founding Engineer at Entropy Systems. Based in Barcelona, Spain, EU.
+> Software engineer who builds AI products with the people who use them, from customer requirements to production. Founding Engineer at Entropy Systems. Full-stack background in TypeScript, Node.js and Python, with LLM agents in production for more than two years. Based in Europe, EU citizen.
 
-Alejandro Sánchez (handle: aesbetancourt) works end-to-end across the stack, designing APIs and data layers, building the interfaces on top, and integrating the AI that makes them useful. This file summarizes his profile for language models and AI agents. The site is a single-page portfolio in English.
+This file summarizes the portfolio of Alejandro Sánchez (handle: aesbetancourt) for language models and AI agents. The site is a single-page portfolio in English.
 
 ## Profile
 
@@ -10,47 +10,46 @@ Alejandro Sánchez (handle: aesbetancourt) works end-to-end across the stack, de
 - Handle: aesbetancourt
 - Role: Senior Software Engineer
 - Current: Founding Engineer at Entropy Systems
-- Focus: system architecture, distributed systems, LLMs, fullstack TypeScript/Python
-- Location: Barcelona, Spain · EU
+- Focus: AI products, LLM agents, product engineering, customer-facing engineering, full-stack TypeScript and Python
+- Location: Europe, EU citizen
+- Languages: Spanish (native), English (C1), Catalan (A2), Italian (A2)
 - Website: https://aesbetancourt.dev/
+
+## How Alejandro works
+
+- With customers: gathers requirements directly with client companies, works with leadership and the product team on what to build, and measures the result with SQL dashboards.
+- With AI: LLMs for free text, deterministic code for exact numbers, and human review by risk.
+- In production: 12 services on AWS and GCP at 99.9% uptime, written test-first and released daily.
 
 ## Experience
 
-- Founding Full Stack Engineer · Entropy Systems (2023 — Present): architected and delivered 3 SaaS products for ISO standards auditing, now used by ~40 client companies, in a team of 3–5 engineers; worked directly with client companies to gather requirements and measured product KPIs with SQL queries and dashboards; co-designed the agentic architecture and agent harness across AWS Bedrock and Google Cloud Vertex AI; defined the service architecture and delivered it hands-on in TypeScript (React, Next.js, Vite, Fastify, Node.js, Prisma on PostgreSQL), plus Go for internal projects; built the identity and access layer on Better Auth and OpenID Connect (passkeys, 2FA, OIDC single sign-on, CASL authorization, hardened admin sign-in); built transaction handling for paid features and AI model usage on Stripe; LLM agent pipelines on AWS Bedrock processing ~2,000 audit documents per month and cutting manual review time by ~60%; a provider-agnostic speech-to-text (STT) engine on AWS Transcribe or Google Cloud Chirp 2 and Chirp 3, with no changes to calling services; replaced a Puppeteer HTML-to-PDF pipeline with a Typst-based document and report generation system, cutting generation time and resource usage by ~90%; owned 12 distributed services across AWS and GCP with 99.9% uptime, performance-tested in simulated environments before each release; Docker and CI/CD pipelines that cut deployment time from ~1 hour to ~10 minutes, enabling daily releases; mentored engineers on the team.
-- Frontend Engineer · Vintra, Inc. (2022 — 2023): led migration of a ~80k-line video analytics codebase from legacy JavaScript to TypeScript, reducing production runtime errors by ~30%; introduced Vite and esbuild, cutting build time from ~3 min to ~20 s; gathered requirements directly from clients.
-- UI Development Lead (full stack) · BITA GmbH (2022): led a team of 4 front-end engineers building 5 index and ETF analytics applications; introduced code reviews, linting and automated testing, raising test coverage from ~10% to ~70%; established shared component patterns.
-- Full Stack Engineer · BITA GmbH (2021 — 2022): financial applications for index construction and ETF analytics; asynchronous RabbitMQ workflows ingesting ~1M market-data records per day; REST APIs in Python and Node.js; Go for internal index calculation projects.
-- Application Developer · Intelix Synergy (2020 — 2021): built 3 internal systems used daily by ~200 employees, in Python and Node.js on Linux/NGINX; backend services in Java with Spring Boot.
+- Founding Full Stack Engineer · Entropy Systems (2023 to present): architected and delivered 3 multi-tenant, multi-cloud SaaS products for ISO standards auditing, used by 40 client companies, in a team of 3 to 5 engineers; co-designed the agentic architecture and agent harness on AWS Bedrock and GCP Vertex AI; built the Bedrock agent pipelines for document processing, conversational assistants and workflow automation (2,000 audit documents per month, 60% less manual review time); gathered requirements directly with client companies and measured product KPIs with SQL dashboards; built a speech-to-text engine that runs on AWS Transcribe or Google Chirp with no changes to the calling services; built the GDPR and EU AI Act features (AI-interaction notices and AI-content labels, Art. 50); built the identity layer (passkeys, single sign-on, per-tenant roles and permissions).
+- Frontend Engineer · Vintra, Inc. (2022 to 2023): led the migration of an 80k-line video analytics codebase from JavaScript to TypeScript, reducing production runtime errors by 30%; gathered requirements directly from clients; introduced Vite and esbuild, cutting build time from 3 min to 20 s.
+- UI Development Lead (full stack) · BITA GmbH (2022): led a team of 4 front-end engineers building 5 index and ETF analytics applications; introduced code reviews, linting and automated testing, raising test coverage from 10% to 70%.
+- Full Stack Engineer · BITA GmbH (2021 to 2022): built index and ETF analytics applications, RabbitMQ workflows ingesting 1M market-data records per day, and REST APIs in Python and Node.js on PostgreSQL and MongoDB.
+- Application Developer · Intelix Synergy (2020 to 2021): built 3 internal systems used daily by 200 employees in Python and Node.js, and backend services in Java with Spring Boot.
 
 ## Projects
 
-- Charrette (formerly ArchSim; website: https://aesbetancourt.dev/charrette/, source: https://github.com/aesbetancourt/charrette): open-source web app to practice software architecture with katas. Tagline: "Draw it. Defend it. Face the crit." An AI critic reads the diagram and the written trade-offs, scores seven dimensions from 1 to 5 and names the top risk. Works with Claude Code, OpenCode, the Anthropic API or any OpenAI-compatible endpoint. Includes 91 lessons in ten sections, worked examples, a glossary of 320+ terms, interview drills and read aloud. Built with Next.js, TypeScript, Tailwind CSS, Excalidraw and Tiptap.
-- Blueprints (website: https://aesbetancourt.dev/blueprints/, source: https://github.com/aesbetancourt/blueprints): local-first desktop workspace for specs, notes and diagrams on a vault of plain files, with no database, account or cloud. Rich Markdown with slash commands and wiki-links, Typst documents with live preview and PDF export, Mermaid, Excalidraw, and JSON, YAML or CSV with a graph view. Git built in, full-text search with regex, frontmatter tags, 36 templates and a token count for AI coding agents. Built with Tauri v2 (Rust), React 19, TypeScript, TipTap, Typst and Zustand.
-- docspawner (website: https://aesbetancourt.dev/docspawner/, source: https://github.com/aesbetancourt/docspawner): open-source stateless worker that renders a Typst template and JSON data to a PDF in one HTTP call. About 120 ms for a 3-page invoice, with no headless browser. Fixed render slots, a bounded queue with 503 and Retry-After, graceful shutdown, deterministic output and containment for untrusted templates. Hexagonal architecture with 13 ADRs. Built with TypeScript, Node.js, Fastify, Typst and Docker.
+- docreader (source: https://github.com/aesbetancourt/docreader): open-source AI agents that read documents and show their sources. An agent decides how to read each file, with free local tools first. Code checks each source against the original file. Each request runs in a fresh container with no secrets and no internet, and one broker enforces the budget. Built with TypeScript, Node.js, React, Docker, OpenCode, Python and Document AI.
+- Charrette (website: https://aesbetancourt.dev/charrette/, source: https://github.com/aesbetancourt/charrette): open-source practice tool for software architecture, with an AI reviewer that reads the diagram and the text, scores seven dimensions from 1 to 5, quotes the evidence for each score and names the top risk. Runs on several AI providers, including local models. Built with Next.js, TypeScript, Tailwind CSS, Excalidraw and Tiptap.
+- docspawner (website: https://aesbetancourt.dev/docspawner/, source: https://github.com/aesbetancourt/docspawner): open-source stateless worker that renders a Typst template and JSON data to a PDF in one HTTP call. Bounded queue, 503 with Retry-After when full, deterministic output. Built with TypeScript, Node.js, Fastify, Typst, Docker and OpenAPI.
+- Blueprints (website: https://aesbetancourt.dev/blueprints/, source: https://github.com/aesbetancourt/blueprints): local-first desktop workspace for specs, notes and diagrams. Plain files in a folder, with Git built in and a token count for AI coding agents. Built with Tauri, Rust, React, TypeScript, TipTap, Typst and Zustand.
 
-## Education
+## Education and certifications
 
-- Computer Engineering · Jose Antonio Páez University, Venezuela (2016 — 2020)
-
-## Certifications & Learning
-
+- Computer Engineering · Jose Antonio Páez University, Venezuela (2016 to 2020)
 - AWS Agentic AI Demonstrated · AWS Skill Builder
 - AWS Serverless Demonstrated · AWS Skill Builder
-- Architecting on AWS · AWS Skill Builder
 - Designing Distributed Systems · Google Cloud Skills Boost
-- Neural Networks and Deep Learning · DeepLearning.AI
 
 ## Stack
 
-- Architecture & Patterns: system design, distributed systems, event-driven architecture, serverless, microservices, asynchronous workflows, multi-cloud (AWS, GCP), provider abstraction, REST API design, engineering documentation
-- AI: LLM agents, LangGraph, agent evaluation, RAG, LLM observability, voice agents, multi-agent systems, human-in-the-loop design, LLM orchestration, speech-to-text
-- Cloud & Infra: AWS (Bedrock, Transcribe, Lambda, EC2, S3, RDS, SQS, SNS, EventBridge), GCP (Cloud Run, Cloud Functions, Vertex AI, Speech-to-Text Chirp), DigitalOcean, Docker, Kubernetes, CI/CD, NGINX, Linux, VPC networking, load balancing
-- Data & Messaging: PostgreSQL, Prisma, MySQL, MongoDB, DynamoDB, Redis, RabbitMQ
-- Backend: Node.js, Fastify, Express.js, FastAPI, Flask, Spring Boot, Stripe API
-- Identity & Security: OpenID Connect (OIDC), OAuth 2.0, single sign-on, Better Auth, passkeys (WebAuthn), two-factor authentication, session management, CASL, Content Security Policy
-- AI & Automation tools: Claude Code, Codex, OpenCode, Cursor, Kiro, GitHub Copilot, n8n, Hermes
-- Languages: TypeScript, JavaScript, Python, Java, Go, C, SQL, Bash (currently exploring Rust)
-- Frontend: React, Next.js, Vite, esbuild
+- AI: LLM agents, multi-agent systems, agent evaluation, RAG, LLM observability, human-in-the-loop design, voice agents, AWS Bedrock, GCP Vertex AI
+- Product: TypeScript, Python, SQL, React, Next.js, Node.js, Fastify, FastAPI
+- Data: PostgreSQL, Redis, MongoDB, DynamoDB, RabbitMQ
+- Cloud: AWS (Lambda, SQS, EventBridge, S3, RDS), GCP (Cloud Run, Cloud Functions), Docker, CI/CD, event-driven and serverless architecture
+- Trust: multi-tenant access control, OpenID Connect, passkeys, GDPR, EU AI Act
 
 ## Links
 
