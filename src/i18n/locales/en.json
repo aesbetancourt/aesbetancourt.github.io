@@ -50,39 +50,48 @@
         "company": "Vintra, Inc.",
         "role": "Frontend Engineer",
         "years": "2022 to 2023",
-        "summary": "Moved a video analytics product to TypeScript, with requirements taken directly from clients.",
+        "summary": "Moved a video surveillance product from legacy JavaScript to TypeScript, working directly with clients and the product team.",
         "bullets": [
-          "Led the migration of an 80k-line codebase from legacy JavaScript to TypeScript.",
-          "Gathered requirements directly from clients, and worked with product and design on a complex, data-rich interface.",
-          "Introduced Vite and esbuild, cutting build time from 3 min to 20 s."
+          "Led the migration of an 80k-line video analytics codebase to TypeScript, which reduced production runtime errors by 30%.",
+          "Gathered requirements directly from clients for a complex, data-rich surveillance interface.",
+          "Worked with product and design to keep the UI behavior consistent across the product.",
+          "Introduced Vite and esbuild into the build pipeline, cutting build time from 3 min to 20 s."
         ]
       },
       "bita_lead": {
         "company": "BITA GmbH",
         "role": "UI Development Lead (full stack)",
         "years": "2022",
-        "summary": "Led front-end engineering for index and ETF analytics.",
+        "summary": "Led the front-end team behind 5 index and ETF analytics applications, and still shipped code across the stack.",
         "bullets": [
-          "Led a team of 4 engineers, and set the engineering standards across 5 applications.",
-          "Introduced code reviews, linting and automated testing."
+          "Led a team of 4 front-end engineers, setting the engineering standards and driving delivery quality.",
+          "Introduced code reviews, linting and automated testing, raising test coverage from 10% to 70%.",
+          "Established shared component patterns and one consistent architecture across the applications.",
+          "Built UI features in TypeScript and backend APIs in Python."
         ]
       },
       "bita_dev": {
         "company": "BITA GmbH",
         "role": "Full Stack Engineer",
         "years": "2021 to 2022",
-        "summary": "Built index tools and async market-data workflows.",
+        "summary": "Built financial applications for index construction and ETF analytics, from the interface to the data layer.",
         "bullets": [
-          "Designed RabbitMQ workflows, and built REST APIs in Python and Node.js on PostgreSQL and MongoDB."
+          "Built and maintained the applications across frontend, backend and data layers.",
+          "Designed asynchronous RabbitMQ workflows that ingest 1M market-data records per day.",
+          "Built REST APIs and backend services in Python and Node.js on PostgreSQL and MongoDB.",
+          "Wrote Go for internal index calculation projects."
         ]
       },
       "intelix": {
         "company": "Intelix Synergy",
         "role": "Application Developer",
         "years": "2020 to 2021",
-        "summary": "Built internal systems for registration and traceability.",
+        "summary": "Built the internal systems that 200 employees used every day, from the interface to the server.",
         "bullets": [
-          "Built 3 systems in Python and Node.js, and backend services in Java with Spring Boot."
+          "Built 3 systems for registration, traceability and collaborator lifecycle management, in Python and Node.js.",
+          "Developed the front-end interfaces and the services behind business operations and data tracking.",
+          "Developed backend services in Java with Spring Boot.",
+          "Deployed and operated the services on Linux servers, with NGINX as a reverse proxy."
         ]
       }
     }
@@ -99,7 +108,8 @@
     "coverage": "test coverage",
     "records": "records / day",
     "systems": "internal systems",
-    "users": "daily users"
+    "users": "daily users",
+    "build": "build time"
   },
   "projects": {
     "heading": "What I build on my own",

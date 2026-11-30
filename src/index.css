@@ -41,6 +41,11 @@ p,
 dl {
   margin: 0;
 }
+p,
+li,
+.one-line {
+  text-wrap: pretty;
+}
 h1,
 h2,
 h3 {

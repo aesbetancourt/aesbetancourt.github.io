@@ -103,6 +103,7 @@ export const keyFigures = {
   vintra: [
     { value: "80k", label: "codebase" },
     { value: "−30%", label: "errors" },
+    { value: "3m → 20s", label: "build" },
   ],
   bita_lead: [
     { value: "4", label: "team" },

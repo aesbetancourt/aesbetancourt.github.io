@@ -19,11 +19,11 @@ export function Experience() {
   return (
     <section id="experience">
       <h2>{t("experience.heading")}</h2>
-      {experienceKeys.map((key, i) => {
+      {experienceKeys.map((key) => {
         const entry = `experience.entries.${key}`
         const bullets = t(`${entry}.bullets`, { returnObjects: true }) as string[]
         return (
-          <details key={key} open={i === 0}>
+          <details key={key} open>
             <summary>
               <span className="years">{t(`${entry}.years`)}</span>
               <span>
