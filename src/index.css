@@ -127,6 +127,44 @@ h2 {
   letter-spacing: -0.01em;
 }
 
+/* ---------------- SCROLLBAR ---------------- */
+.scrollbar {
+  display: none;
+}
+/* Phones, and browsers without scripts, keep the native scrollbar. */
+@media (hover: hover) and (pointer: fine) and (scripting: enabled) {
+  html {
+    scrollbar-width: none;
+  }
+  html::-webkit-scrollbar,
+  body::-webkit-scrollbar {
+    display: none;
+  }
+  .scrollbar:not([hidden]) {
+    position: fixed;
+    z-index: 2;
+    inset: 6px 0 6px auto;
+    display: block;
+    width: 20px;
+    touch-action: none;
+  }
+  .scrollbar div {
+    position: absolute;
+    top: 0;
+    right: 6px;
+    width: 5px;
+    background: var(--ink);
+    border-radius: 3px;
+    /* A paper edge keeps it clear on the dark parts of the lines. */
+    box-shadow: 0 0 0 2px var(--paper);
+    transition: width 0.15s ease;
+  }
+  .scrollbar:hover div,
+  .scrollbar.held div {
+    width: 9px;
+  }
+}
+
 /* ---------------- HERO ---------------- */
 .hero {
   position: relative;
@@ -432,7 +470,8 @@ footer .links {
 }
 
 @media print {
-  .field {
+  .field,
+  .scrollbar:not([hidden]) {
     display: none;
   }
   section,

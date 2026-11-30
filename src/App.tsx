@@ -5,6 +5,7 @@ import { Experience } from "@/components/experience"
 import { Hero } from "@/components/hero"
 import { HowIWork } from "@/components/how-i-work"
 import { Projects } from "@/components/projects"
+import { Scrollbar } from "@/components/scrollbar"
 import { Stack } from "@/components/stack"
 
 function App() {
@@ -20,6 +21,7 @@ function App() {
         <Education />
         <Contact />
       </main>
+      <Scrollbar />
     </>
   )
 }
