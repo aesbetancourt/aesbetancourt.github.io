@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next"
 import { keyFigures } from "@/lib/data"
+import { Prose } from "./prose"
 
 const experienceKeys = ["entropy", "vintra", "bita_lead", "bita_dev", "intelix"] as const
 
@@ -31,7 +32,9 @@ export function Experience() {
                 <br />
                 {t(`${entry}.role`)}
               </span>
-              <span className="one-line">{t(`${entry}.summary`)}</span>
+              <span className="one-line">
+                <Prose text={t(`${entry}.summary`)} />
+              </span>
               <span className="figures">
                 {keyFigures[key].map((figure) => (
                   <span key={figure.label}>
@@ -42,7 +45,9 @@ export function Experience() {
             </summary>
             <ul>
               {bullets.map((bullet) => (
-                <li key={bullet}>{bullet}</li>
+                <li key={bullet}>
+                  <Prose text={bullet} />
+                </li>
               ))}
             </ul>
           </details>

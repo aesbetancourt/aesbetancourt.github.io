@@ -6,6 +6,8 @@ const INK = "#5a5f69"
 const PITCH = 5.6 // distance between two lines, in px
 const STEP = 4 // distance between two points of a line, in px
 const TILE_HEIGHT = 1024
+const FONTS = ['1em "Old Standard TT"', 'italic 1em "Old Standard TT"', '1em "Alegreya Sans"']
+const FONT_TIMEOUT = 2000 // ms
 const MOBILE_WIDTH = 760 // keep the same value in index.css
 const SLOPE = Math.tan((9 * Math.PI) / 180)
 const CROSS_SLOPE = -Math.tan((34 * Math.PI) / 180)
@@ -152,10 +154,15 @@ function measure(): Layout | null {
   return { width, heroBottom, contactBottom, height, mobile, knots }
 }
 
-function drawTile(canvas: HTMLCanvasElement, l: Layout, n: number, tileHeight: number, scale: number) {
+function placeTile(canvas: HTMLCanvasElement, l: Layout, n: number, tileHeight: number) {
   const top = n * tileHeight
   const h = Math.min(tileHeight, l.height - top)
   canvas.style.cssText = `top:${top}px;width:${l.width}px;height:${h}px`
+  return { top, h }
+}
+
+function drawTile(canvas: HTMLCanvasElement, l: Layout, n: number, tileHeight: number, scale: number) {
+  const { top, h } = placeTile(canvas, l, n, tileHeight)
   canvas.width = Math.round(l.width * scale)
   canvas.height = Math.round(h * scale)
   const g = canvas.getContext("2d")
@@ -243,6 +250,8 @@ export function mountEngraving(host: HTMLElement) {
   let lastScale = 0
   let pending: number[] = []
   let timer = 0
+  let started = false
+  let cancelled = false
 
   const scaleNow = () => Math.min(2, window.devicePixelRatio || 1)
 
@@ -252,8 +261,10 @@ export function mountEngraving(host: HTMLElement) {
   }
 
   const update = () => {
+    if (!started) return
     const next = measure()
     if (!next) return
+    const first = !layout
     const scale = scaleNow()
     const from = scale === lastScale ? firstChange(layout, next) : 0
     layout = next
@@ -267,6 +278,7 @@ export function mountEngraving(host: HTMLElement) {
     const before = host.children.length
     while (host.children.length > count) host.lastChild?.remove()
     while (host.children.length < count) host.append(document.createElement("canvas"))
+    for (let n = before; n < count; n++) placeTile(host.children[n] as HTMLCanvasElement, next, n, tileHeight)
 
     const stale = new Set(pending.filter((n) => n < count))
     for (let n = 0; n < count; n++) if ((n + 1) * tileHeight > from || n >= before) stale.add(n)
@@ -277,6 +289,8 @@ export function mountEngraving(host: HTMLElement) {
     const visible = (n: number) => (n + 1) * tileHeight > viewTop && n * tileHeight < viewBottom
     const tiles = [...stale].sort((a, b) => a - b)
     tiles.filter(visible).forEach((n) => render(n, tileHeight))
+    // Fade in after the browser has the first picture. The fade is in index.css.
+    if (first) requestAnimationFrame(() => host.classList.add("shown"))
     pending = tiles.filter((n) => !visible(n))
 
     window.clearTimeout(timer)
@@ -298,15 +312,25 @@ export function mountEngraving(host: HTMLElement) {
   // Toggle does not bubble, so listen in the capture phase.
   document.addEventListener("toggle", update, true)
   window.addEventListener("resize", update)
-  void document.fonts?.ready.then(update)
-  update()
+
+  // The fonts change the height of the page. Draw once, after they load.
+  const start = () => {
+    if (started || cancelled) return
+    started = true
+    update()
+  }
+  const fontTimer = window.setTimeout(start, FONT_TIMEOUT)
+  Promise.all(FONTS.map((font) => document.fonts.load(font))).then(start, start)
 
   return () => {
+    cancelled = true
     window.clearTimeout(timer)
+    window.clearTimeout(fontTimer)
     observer.disconnect()
     document.removeEventListener("toggle", update, true)
     window.removeEventListener("resize", update)
     layout = null
+    host.classList.remove("shown")
     host.replaceChildren()
   }
 }

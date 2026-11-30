@@ -46,6 +46,20 @@ li,
 .one-line {
   text-wrap: pretty;
 }
+/* Justify the reading text. Short display lines and lists of names stay on the
+   left: they have too few words for even spaces. */
+.row.brief p,
+.row li,
+details li,
+.one-line {
+  text-align: justify;
+  text-wrap: wrap;
+}
+@media (min-width: 1001px) {
+  .stack dd {
+    text-align: justify;
+  }
+}
 h1,
 h2,
 h3 {
@@ -82,6 +96,15 @@ summary:focus-visible {
   inset: 0 0 auto;
   overflow: hidden;
   pointer-events: none;
+  opacity: 0;
+}
+.field.shown {
+  opacity: 1;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .field.shown {
+    transition: opacity 1.4s ease-in-out;
+  }
 }
 .field canvas {
   position: absolute;
@@ -166,7 +189,7 @@ nav {
   letter-spacing: -0.01em;
 }
 .row ul {
-  max-width: 62ch;
+  max-width: 84ch;
   margin: 16px 0 14px;
   padding-left: 18px;
 }
@@ -174,7 +197,7 @@ nav {
   padding: 3px 0;
 }
 .tagline {
-  max-width: 34ch;
+  max-width: 84ch;
   font: italic 400 clamp(22px, 2vw, 28px) / 1.28 var(--display);
 }
 .made-with {
@@ -197,7 +220,7 @@ nav {
   font-size: clamp(26px, 2.4vw, 36px);
 }
 .row.brief p {
-  max-width: 58ch;
+  max-width: 84ch;
   font-size: 19px;
 }
 
@@ -207,7 +230,7 @@ details {
 }
 summary {
   display: grid;
-  grid-template-columns: 118px 1fr 232px;
+  grid-template-columns: 118px 1fr 260px;
   gap: 6px 20px;
   align-items: start;
   padding: 22px 0;
@@ -235,6 +258,7 @@ summary::-webkit-details-marker {
   display: grid;
   grid-template-columns: 1fr 1fr;
   gap: 8px 14px;
+  margin-left: 28px;
   color: var(--soft);
   font-size: 15px;
   line-height: 1.25;
@@ -250,7 +274,7 @@ summary::-webkit-details-marker {
   font-family: var(--text);
 }
 details ul {
-  max-width: 66ch;
+  max-width: 84ch;
   margin: 0 0 28px 136px;
   padding-left: 18px;
 }
@@ -296,6 +320,18 @@ footer .links {
 }
 
 /* ---------------- NARROW ---------------- */
+/* Small laptops: the numbers go below the summary, so that the text has room. */
+@media (max-width: 1340px) {
+  summary {
+    grid-template-columns: 118px 1fr;
+  }
+  .figures {
+    grid-row: 3;
+    grid-column: 2;
+    grid-template-columns: repeat(4, 1fr);
+    margin: 14px 0 4px;
+  }
+}
 @media (max-width: 1000px) {
   .row {
     grid-template-columns: 1fr;
@@ -314,9 +350,10 @@ footer .links {
     grid-column: 1;
   }
   .figures {
-    gap: 8px 18px;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px 18px;
     max-width: 420px;
-    margin-top: 6px;
+    margin: 16px 0 6px;
   }
   details ul {
     margin-left: 0;
@@ -375,6 +412,22 @@ footer .links {
   }
   .row.brief h3 {
     font-size: 30px;
+  }
+}
+
+/* Narrow columns need hyphens for even spaces. */
+@media (max-width: 760px) {
+  .row.brief p,
+  .row li,
+  details li,
+  .one-line {
+    -webkit-hyphens: auto;
+    hyphens: auto;
+    hyphenate-limit-chars: 7 3 3;
+  }
+  .whole {
+    -webkit-hyphens: manual;
+    hyphens: manual;
   }
 }
 

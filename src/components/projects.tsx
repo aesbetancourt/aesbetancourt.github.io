@@ -1,5 +1,6 @@
 import { useTranslation } from "react-i18next"
 import { projects } from "@/lib/data"
+import { Prose } from "./prose"
 
 export function Projects() {
   const { t } = useTranslation()
@@ -28,7 +29,9 @@ export function Projects() {
               <p className="tagline">{t(`projects.entries.${key}.tagline`)}</p>
               <ul>
                 {bullets.map((bullet) => (
-                  <li key={bullet}>{bullet}</li>
+                  <li key={bullet}>
+                    <Prose text={bullet} />
+                  </li>
                 ))}
               </ul>
               <p className="made-with">{stack.join(", ")}</p>
