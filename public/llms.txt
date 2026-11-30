@@ -1,6 +1,6 @@
 # Alejandro Sánchez · Senior Software Engineer
 
-> Software engineer who builds AI products with the people who use them, from customer requirements to production. Founding Engineer at Entropy Systems. Full-stack background in TypeScript, Node.js and Python, with LLM agents in production for more than two years. Based in Europe, EU citizen.
+> Software engineer who builds AI products with the people who use them, from customer requirements to production. Founding Engineer at Entropy Systems. Full-stack background in TypeScript, Node.js and Python, with LLM agents in production for more than two years. Based in Europe.
 
 This file summarizes the portfolio of Alejandro Sánchez (handle: aesbetancourt) for language models and AI agents. The site is a single-page portfolio in English.
 
@@ -11,7 +11,7 @@ This file summarizes the portfolio of Alejandro Sánchez (handle: aesbetancourt)
 - Role: Senior Software Engineer
 - Current: Founding Engineer at Entropy Systems
 - Focus: AI products, LLM agents, product engineering, customer-facing engineering, full-stack TypeScript and Python
-- Location: Europe, EU citizen
+- Location: Europe
 - Languages: Spanish (native), English (C1), Catalan (A2), Italian (A2)
 - Website: https://aesbetancourt.dev/
 
