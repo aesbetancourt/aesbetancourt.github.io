@@ -2,9 +2,12 @@ export const skills = {
   ai: [
     "LLM agents",
     "multi-agent systems",
+    "Google ADK",
+    "LangGraph",
+    "MCP",
     "agent evaluation",
     "RAG",
-    "LLM observability",
+    "LLM observability (Langfuse)",
     "human-in-the-loop design",
     "voice agents",
     "AWS Bedrock",
@@ -19,10 +22,11 @@ export const skills = {
     "Node.js",
     "Fastify",
     "FastAPI",
+    "product analytics (PostHog)",
   ],
   data: [
     "PostgreSQL",
-    "Redis",
+    "Redis (Streams)",
     "MongoDB",
     "DynamoDB",
     "RabbitMQ",
@@ -31,6 +35,7 @@ export const skills = {
     "AWS (Lambda, SQS, EventBridge, S3, RDS)",
     "GCP (Cloud Run, Cloud Functions)",
     "Docker",
+    "Kubernetes (GKE)",
     "CI/CD",
     "event-driven and serverless architecture",
   ],
@@ -46,7 +51,9 @@ export const skills = {
 export const certifications = [
   "AWS Agentic AI Demonstrated",
   "AWS Serverless Demonstrated",
+  "Architecting on AWS",
   "Designing Distributed Systems, Google Cloud",
+  "Neural Networks and Deep Learning, DeepLearning.AI",
 ]
 
 // Personal projects. The text for each key is in en.json.
@@ -95,10 +102,10 @@ export const socialLinks = {
 // Headline numbers for each role. Each label is a key under "figures" in en.json.
 export const keyFigures = {
   entropy: [
-    { value: "40", label: "clients" },
-    { value: "2,000", label: "documents" },
+    { value: "25", label: "organizations" },
+    { value: "200+", label: "product_users" },
     { value: "−60%", label: "review" },
-    { value: "99.9%", label: "uptime" },
+    { value: "85%", label: "accepted" },
   ],
   vintra: [
     { value: "80k", label: "codebase" },

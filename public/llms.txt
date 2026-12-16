@@ -1,6 +1,6 @@
 # Alejandro Sánchez · Senior Software Engineer
 
-> Software engineer who builds AI products with the people who use them, from customer requirements to production. Founding Engineer at Entropy Systems. Full-stack background in TypeScript, Node.js and Python, with LLM agents in production for more than two years. Based in Europe.
+> Software engineer who builds AI products with the people who use them, from customer requirements to production. Founding Engineer at Entropy Systems. Full-stack background in TypeScript, Node.js and Python, with LLM agents in production since 2023. Based in Europe.
 
 This file summarizes the portfolio of Alejandro Sánchez (handle: aesbetancourt) for language models and AI agents. The site is a single-page portfolio in English.
 
@@ -18,13 +18,13 @@ This file summarizes the portfolio of Alejandro Sánchez (handle: aesbetancourt)
 ## How Alejandro works
 
 - With customers: gathers requirements directly with client companies, works with leadership and the product team on what to build, and measures the result with SQL dashboards.
-- With AI: LLMs for free text, deterministic code for exact numbers, and human review by risk.
-- In production: 12 services on AWS and GCP at 99.9% uptime, written test-first and released daily.
+- With AI: LLMs for free text, deterministic code for exact numbers, and human review by risk. Agents write most of the code, but people write the decisions.
+- In production: owns 7 services on AWS and GCP with uptime checks and alerts, written test-first. Cut deploy time from 1 hour to 10 minutes.
 
 ## Experience
 
-- Founding Full Stack Engineer · Entropy Systems (2023 to present): architected and delivered 3 multi-tenant, multi-cloud SaaS products for ISO standards auditing, used by 40 client companies, in a team of 3 to 5 engineers; co-designed the agentic architecture and agent harness on AWS Bedrock and GCP Vertex AI; built the Bedrock agent pipelines for document processing, conversational assistants and workflow automation (2,000 audit documents per month, 60% less manual review time); gathered requirements directly with client companies and measured product KPIs with SQL dashboards; built a speech-to-text engine that runs on AWS Transcribe or Google Chirp with no changes to the calling services; built the GDPR and EU AI Act features (AI-interaction notices and AI-content labels, Art. 50); built the identity layer (passkeys, single sign-on, per-tenant roles and permissions).
-- Frontend Engineer · Vintra, Inc. (2022 to 2023): led the migration of an 80k-line video analytics codebase from JavaScript to TypeScript, reducing production runtime errors by 30%; gathered requirements directly from clients; worked with product and design on a complex surveillance interface; introduced Vite and esbuild, cutting build time from 3 min to 20 s.
+- Founding Full Stack Engineer · Entropy Systems (2023 to present): architected and delivered 3 multi-tenant, multi-cloud SaaS products for ISO standards auditing, used by 25 organizations and over 200 users, leading the engineering team; co-designed the agentic architecture and agent harness on AWS Bedrock and GCP Vertex AI; built the Bedrock agent pipelines that turn scans and documents into structured data, plus conversational assistants and workflow automation (about 60% less manual review time, measured in SQL, Langfuse and PostHog); evaluated the agents with simulated users and LLM-as-judge scoring (about 85% of AI outputs accepted with no edits); owned the speech service end to end in about 3 months, with EU and US data residency, deployment in the client's own cloud and Redis Streams messaging; built a speech-to-text engine that runs on AWS Transcribe or Google Chirp with no changes to the calling services, and voice agents in cascade, half-cascade and speech-to-speech designs; replaced a Puppeteer PDF pipeline with Typst-based document generation (90% less generation time and resource usage); gathered requirements directly with client companies and their leadership, and ran demos and onboarding; led the team's work, mentored junior and mid-level engineers and interviewed candidates; built the GDPR and EU AI Act features (AI-interaction notices and AI-content labels, Art. 50); built the identity layer (passkeys, single sign-on, per-tenant roles and permissions).
+- Frontend Engineer · Vintra, Inc., acquired by Alarm.com (2022 to 2023): led the migration of an 80k-line video analytics codebase from JavaScript to TypeScript, reducing production runtime errors by 30%; gathered requirements directly from clients; worked with product and design on a complex surveillance interface; introduced Vite and esbuild, cutting build time from 3 min to 20 s.
 - UI Development Lead (full stack) · BITA GmbH (2022): led a team of 4 front-end engineers building 5 index and ETF analytics applications; introduced code reviews, linting and automated testing, raising test coverage from 10% to 70%; established shared component patterns; built UI features in TypeScript and backend APIs in Python.
 - Full Stack Engineer · BITA GmbH (2021 to 2022): built index and ETF analytics applications, RabbitMQ workflows ingesting 1M market-data records per day, and REST APIs in Python and Node.js on PostgreSQL and MongoDB; wrote Go for internal index calculation projects.
 - Application Developer · Intelix Synergy (2020 to 2021): built 3 internal systems used daily by 200 employees in Python and Node.js, for registration, traceability and collaborator lifecycle management, and backend services in Java with Spring Boot; deployed and operated them on Linux servers with NGINX.
@@ -41,14 +41,16 @@ This file summarizes the portfolio of Alejandro Sánchez (handle: aesbetancourt)
 - Computer Engineering · Jose Antonio Páez University, Venezuela (2016 to 2020)
 - AWS Agentic AI Demonstrated · AWS Skill Builder
 - AWS Serverless Demonstrated · AWS Skill Builder
+- Architecting on AWS · AWS Skill Builder
 - Designing Distributed Systems · Google Cloud Skills Boost
+- Neural Networks and Deep Learning · DeepLearning.AI
 
 ## Stack
 
-- AI: LLM agents, multi-agent systems, agent evaluation, RAG, LLM observability, human-in-the-loop design, voice agents, AWS Bedrock, GCP Vertex AI
-- Product: TypeScript, Python, SQL, React, Next.js, Node.js, Fastify, FastAPI
-- Data: PostgreSQL, Redis, MongoDB, DynamoDB, RabbitMQ
-- Cloud: AWS (Lambda, SQS, EventBridge, S3, RDS), GCP (Cloud Run, Cloud Functions), Docker, CI/CD, event-driven and serverless architecture
+- AI: LLM agents, multi-agent systems, Google ADK, LangGraph, MCP, agent evaluation, RAG, LLM observability (Langfuse), human-in-the-loop design, voice agents, AWS Bedrock, GCP Vertex AI
+- Product: TypeScript, Python, SQL, React, Next.js, Node.js, Fastify, FastAPI, product analytics (PostHog)
+- Data: PostgreSQL, Redis (Streams), MongoDB, DynamoDB, RabbitMQ
+- Cloud: AWS (Lambda, SQS, EventBridge, S3, RDS), GCP (Cloud Run, Cloud Functions), Docker, Kubernetes (GKE), CI/CD, event-driven and serverless architecture
 - Trust: multi-tenant access control, OpenID Connect, passkeys, GDPR, EU AI Act
 
 ## Links
